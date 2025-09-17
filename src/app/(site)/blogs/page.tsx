@@ -19,7 +19,7 @@ const Blog = () => {
         <>
             <HeroSub
                 title="Blog List"
-                description="Letraset sheets containing Lorem Ipsum passages and more recently with desktop publishing Variou"
+                description="Insights, trends, and tips to help you find your dream property and make smarter real estate decisions."
                 breadcrumbLinks={breadcrumbLinks}
             />
             <section className="flex flex-wrap justify-center dark:bg-darkmode px-4">

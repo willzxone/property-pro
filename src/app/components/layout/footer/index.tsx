@@ -142,7 +142,7 @@ const Footer = () => {
               </p>
               <p className="text-white">
                 Email :
-                <Link href="#" className="text-gray hover:text-white"> real@property.com</Link>
+                <Link href="#" className="text-gray hover:text-white"> real@legacyinn.com</Link>
               </p>
             </div>
           </div>

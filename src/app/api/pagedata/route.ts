@@ -13,20 +13,20 @@ const features = [
     {
         id: 1,
         imgSrc: "/images/features/rating.svg",
-        title: "Great Experience",
-        description: "Letraset sheets containing Lorem Ipsum passages and more recently with desktop publishing Variou"
+        title: "Trusted Expertise",
+        description: "With years of real estate experience, we provide reliable guidance to help you make informed property decisions."
     },
     {
         id: 2,
         imgSrc: "/images/features/Give-Women's-Rights.svg",
-        title: "Great Experience",
-        description: "Letraset sheets containing Lorem Ipsum passages and more recently with desktop publishing Variou"
+        title: "Personalized Service",
+        description: "We understand every client needs are unique, and we tailor our approach to match your goals and preferences."
     },
     {
         id: 3,
         imgSrc: "/images/features/live-chat.svg",
-        title: "Great Experience",
-        description: "Letraset sheets containing Lorem Ipsum passages and more recently with desktop publishing Variou"
+        title: "Seamless Experience",
+        description: "From property search to final deal, we ensure a smooth, stress-free process every step of the way."
     }
 ];
 

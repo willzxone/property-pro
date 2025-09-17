@@ -26,12 +26,11 @@ export default function Testimonials() {
                             width={135}
                         />
                         <p className="text-lg md:text-2xl text-gray mb-6 md:mb-12">
-                            Letraset sheets containing Lorem Ipsum passages and more recently
-                            with desktop publishing Various versions have evolved over the
-                            years, sometimes
+                            Working with LEGACY INN was the best decision we made! They guided us every step of the way, understood our needs perfectly, 
+                            and helped us find our dream home faster than we imagined. Professional, trustworthy, and truly customer focused!
                         </p>
                         <p className="text-lg md:text-2xl">Stephanie Sue</p>
-                        <p className="text-gray text-lg md:text-xl">Designation</p>
+                        <p className="text-gray text-lg md:text-xl">Director, Solman Mall</p>
                     </div>
                 </div>
             </div>
