@@ -3,10 +3,9 @@ import { signIn, useSession } from "next-auth/react";
 import Link from "next/link";
 import { useContext, useState } from "react";
 import SocialSignIn from "../social-button/SocialSignIn";
-import toast, { Toaster } from 'react-hot-toast';
+import toast, { Toaster } from "react-hot-toast";
 import { useRouter } from "next/navigation";
 import Logo from "../../layout/header/logo";
-
 
 const Signin = () => {
   const router = useRouter();
@@ -63,7 +62,6 @@ const Signin = () => {
     }
   };
 
-
   return (
     <div className="pt-40 pb-32 bg-light dark:bg-darkmode">
       <div className="pt-9 flex justify-center items-center text-center ">
@@ -72,15 +70,15 @@ const Signin = () => {
             <Logo />
           </div>
 
-          <SocialSignIn />
+          {/* <SocialSignIn /> */}
 
-          <span className="z-1 relative my-8 block text-center">
+          {/* <span className="z-1 relative my-8 block text-center">
             <span className="-z-1 absolute left-0 top-1/2 block h-px w-full bg-border dark:bg-dark_border"></span>
             <span className="text-primary/40 dark:text-border relative z-10 inline-block bg-white px-3 text-base dark:bg-semidark">
               OR
             </span>
             <Toaster />
-          </span>
+          </span> */}
 
           <form onSubmit={handleSubmit}>
             <div className="mb-[22px]">
@@ -112,7 +110,6 @@ const Signin = () => {
               >
                 Sign In
               </button>
-
             </div>
           </form>
 
@@ -124,7 +121,10 @@ const Signin = () => {
           </Link>
           <p className="text-body-secondary text-base">
             Not a member yet?{" "}
-            <Link href="/signup" className="text-body-secondary hover:text-primary">
+            <Link
+              href="/signup"
+              className="text-body-secondary hover:text-primary"
+            >
               Sign Up
             </Link>
           </p>
